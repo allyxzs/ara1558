@@ -1,0 +1,31 @@
+{
+  "members_total": 120,
+  "present": 84,
+  "quorum_percent": 50,
+  "votes_for": 61,
+  "votes_against": 15,
+  "abstentions": 8,
+  "approval_percent": 50,
+  "agenda": [
+    {
+      "title": "Accounts approval",
+      "minutes": 30,
+      "owner": "Treasurer"
+    },
+    {
+      "title": "New collection point",
+      "minutes": 25,
+      "owner": "Operations"
+    },
+    {
+      "title": "Surplus distribution",
+      "minutes": 20,
+      "owner": "Board"
+    },
+    {
+      "title": "Election of council",
+      "minutes": 35,
+      "owner": "Secretary"
+    }
+  ]
+}
