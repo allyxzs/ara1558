@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="266" viewBox="0 0 900 266">
+<rect width="900" height="266" fill="#0a0e14"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f6fa">ARA 1558 — Cooperative Governance Planner</text>
+<text x="36" y="102" font-family="sans-serif" font-size="16" fill="#dbe7f0">Accounts approval</text>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="84" width="326" height="20" rx="10" fill="#a3e635"/>
+<text x="725" y="102" font-family="sans-serif" font-size="15" fill="#a8b6c4">30 min · Treasurer</text>
+<text x="36" y="146" font-family="sans-serif" font-size="16" fill="#dbe7f0">New collection point</text>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="128" width="271" height="20" rx="10" fill="#a3e635"/>
+<text x="725" y="146" font-family="sans-serif" font-size="15" fill="#a8b6c4">25 min · Operations</text>
+<text x="36" y="190" font-family="sans-serif" font-size="16" fill="#dbe7f0">Surplus distribution</text>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="172" width="217" height="20" rx="10" fill="#a3e635"/>
+<text x="725" y="190" font-family="sans-serif" font-size="15" fill="#a8b6c4">20 min · Board</text>
+<text x="36" y="234" font-family="sans-serif" font-size="16" fill="#dbe7f0">Election of council</text>
+<rect x="330" y="216" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="216" width="380" height="20" rx="10" fill="#a3e635"/>
+<text x="725" y="234" font-family="sans-serif" font-size="15" fill="#a8b6c4">35 min · Secretary</text>
+</svg>
